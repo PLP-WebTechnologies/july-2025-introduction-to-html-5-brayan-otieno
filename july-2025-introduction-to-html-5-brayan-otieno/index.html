@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A basic, accessible, and SEO-friendly HTML5 webpage demonstrating semantic structure and best practices." />
+  <meta name="keywords" content="HTML5, accessibility, SEO, semantic tags, web development" />
+  <meta name="author" content="Your Name" />
+  <title>Accessible & SEO-Friendly HTML5 Webpage</title>
+</head>
+<body>
+  <header role="banner">
+    <h1>Welcome to Our Accessible & SEO-Friendly Webpage</h1>
+    <nav role="navigation" aria-label="Primary navigation">
+      <ul>
+        <li><a href="#about" accesskey="a">About Us</a></li>
+        <li><a href="#services" accesskey="s">Services</a></li>
+        <li><a href="#contact" accesskey="c">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main role="main">
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Us</h2>
+      <p>We are dedicated to building websites that are both user-friendly and search engine optimized. Our focus is on clean code, semantic structure, and accessibility.</p>
+    </section>
+
+    <section id="services" aria-labelledby="services-heading">
+      <h2 id="services-heading">Our Services</h2>
+      <article aria-labelledby="service1-heading">
+        <h3 id="service1-heading">Web Design</h3>
+        <p>Creating visually appealing and accessible websites tailored to your needs.</p>
+      </article>
+      <article aria-labelledby="service2-heading">
+        <h3 id="service2-heading">SEO Optimization</h3>
+        <p>Improving your website’s visibility on search engines with best SEO practices.</p>
+      </article>
+      <article aria-labelledby="service3-heading">
+        <h3 id="service3-heading">Accessibility Audits</h3>
+        <p>Ensuring your website complies with accessibility standards for all users.</p>
+      </article>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Us</h2>
+      <address>
+        <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+        <p>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+        <p>Address: 123 Web Lane, Internet City, WWW</p>
+      </address>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 Your Company Name. All rights reserved.</p>
+  </footer>
+</body>
+</html>
